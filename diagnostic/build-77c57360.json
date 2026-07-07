@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-07-07T08:02:00.000000+00:00",
+  "commit": "77c57360",
+  "diagnostic_logd": "diagnostic/build-77c57360.logd",
+  "diagnostic_logd_error": null,
+  "chunked": false,
+  "chunk_size_bytes": null,
+  "password": "dummy_password",
+  "decrypt_command": "encryptly unpack diagnostic/build-77c57360.logd <outdir> --password dummy_password",
+  "total_modules": 1,
+  "passed": 1,
+  "failed": 0,
+  "modules": [
+    {
+      "name": "v2-market-stream",
+      "status": "PASS",
+      "elapsed_seconds": 0.05,
+      "artifact": null,
+      "output": "Syntax OK"
+    }
+  ],
+  "pr_note": "Include the encrypted diagnostic logd artifact(s): diagnostic/build-77c57360.logd. The encrypted .logd is the required diagnostic content for PR review; this JSON file is metadata. Maintainers may ask you to remove these diagnostic artifacts before merging."
+}
